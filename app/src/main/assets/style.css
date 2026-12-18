@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;background:#141519;color:#f4f5f7;font:16px system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:12px 18px 40px;padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(40px,env(safe-area-inset-bottom))}
+header{text-align:center;margin-bottom:12px}header small{letter-spacing:3px;color:#aab4c5}h1{margin:4px 0;font-size:26px}p{margin:6px 0;color:#aab4c5}
+button{width:100%;min-width:0;border:1px solid #363e4d;border-radius:15px;background:#252b36;color:#fff;min-height:54px;padding:8px 4px;font:500 clamp(14px,4vw,17px) system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+button:active{filter:brightness(1.25);transform:scale(.98)}button:focus-visible{outline:3px solid #8fbfff}
+#status,#feedback{text-align:center;overflow-wrap:anywhere;font-size:13px;min-height:20px;margin:10px 0}#status.ready{color:#62d998}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px;margin:12px 0}
+.power,.wake{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;min-height:54px}.power{background:#852b39}.wake{background:#235b46}.power svg,.wake svg{flex:none}
+.navigation{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:#1d222e;border-radius:36px;padding:15px;margin:18px 0}.navigation button:first-child,.navigation button:last-child{grid-column:2}.navigation button:nth-child(2){grid-column:1}.navigation button{min-height:68px}.ok{background:#426ba5;border-radius:50%}
+.audio-controls{align-items:stretch}.rocker{display:flex;flex-direction:column;gap:8px;text-align:center;justify-content:space-between;min-width:0}.rocker button{width:100%;min-height:54px}.rocker span{font-size:12px;color:#aab4c5}.rocker:nth-child(2){justify-content:center}
+.numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.numbers button:last-child{grid-column:2}
+@media(min-width:600px){main{padding-inline:24px}button{font-size:17px}}
+
+#keyboard{display:flex;align-items:center;justify-content:center;gap:8px}#keyboard svg{flex:none}
+
+[hidden]{display:none!important}select,input{width:100%;padding:12px;background:#252b36;color:white;border:1px solid #363e4d;border-radius:10px;margin:8px 0 16px;font:inherit}#manager button{margin:6px 0}#manager h2{font-size:18px}

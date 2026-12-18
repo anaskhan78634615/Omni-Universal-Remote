@@ -1,0 +1,1 @@
+Android Studio me project open karein, Gradle sync karein, Build APK karein. IR blaster wale Android phone par install karein aur TV ki taraf point karein. Codes TV par test karna zaroori hai. Wi-Fi ki zaroorat nahi hai. App shortcuts ke liye Home use karein.

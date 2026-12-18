@@ -1,0 +1,2 @@
+# Omni Universal Remote V1
+Upgrade from LG V5, same application ID and icon. Build in Android Studio with SDK 35. Offline IR only. LG inherited profile; Samsung32 and Sony SIRC12 experimental profiles, not verified against listed models. Other brands not implemented. Test power and every key before relying on it. Sony media/back unsupported; keyboard sends OK only; playback state local. Saved models are local labels, not verified model-specific codes. No APK build or physical testing performed.
